@@ -93,7 +93,7 @@ This project was developed as part of the **Proyek Telematika** curriculum in 20
 
 ## 👤 Developer
 **Pralambang Manggala S**
-- [LinkedIn Profile](https://www.linkedin.com/in/legalazed/)
+- [LinkedIn Profile](https://www.linkedin.com/in/pralambangms/)
 - [GitHub Profile](https://github.com/legalazedway)
 
 ---
