@@ -8,13 +8,40 @@
 
 ---
 
-## 🚀 Features
+## 📸 App Showcase
 
-- **Virtual Try-On (AR):** Visualise shirts in real-time using advanced pose detection and AR technology.
-- **Dynamic Customization:** Personalise shirts with various colors and designs, powered by real-time image transformation.
-- **Product Catalog:** Seamlessly browse through a curated collection of trendy shirt designs.
-- **Modern UI/UX:** A sleek, intuitive interface designed for a premium shopping experience.
-- **User Management:** Personalized profiles to save wishlists and order history.
+<p align="center">
+  <img src="assets/images/screenshots/ar_preview.jpg" width="300" alt="AR Virtual Try-On">
+  <br>
+  <em>Real-time Virtual Try-On using Google ML Kit Pose Detection</em>
+</p>
+
+<p align="center">
+  <img src="assets/images/screenshots/app_showcase.png" width="700" alt="App Showcase">
+  <br>
+  <em>Login & Dashboard Interfaces</em>
+</p>
+
+---
+
+## 🚀 Key Features
+
+### 1. Augmented Reality (AR) Try-On
+Experience the future of shopping. Using the device's camera, Kaos-go overlays digital shirt designs onto the user's body in real-time, providing an accurate representation of fit and style.
+
+### 2. Real-time Customization
+<p align="center">
+  <img src="assets/images/screenshots/customization_interface.jpg" width="300" alt="Customization Interface">
+</p>
+Users can upload their own designs or choose from a library of graphics. Powered by the <b>Cloudinary API</b>, the app performs dynamic image transformations to blend designs seamlessly with the fabric.
+
+### 3. Intelligent Size Recommender
+<p align="center">
+  <img src="assets/images/screenshots/size_recommender.png" width="300" alt="Size Recommender">
+</p>
+No more guessing games. The app includes a size guide to help users find their perfect fit based on their measurements.
+
+---
 
 ## 🛠️ Tech Stack & Skills
 
@@ -31,13 +58,20 @@
 - **API Orchestration:** Integrating third-party cloud services for complex image manipulation tasks.
 - **Full-Lifecycle Development:** From Figma prototyping to a fully functional Flutter implementation.
 
+## 🔄 App Flow
+<p align="center">
+  <img src="assets/images/screenshots/app_flow.png" width="800" alt="Application Flowchart">
+</p>
+
+---
+
 ## 📥 Installation
 
 Ensure you have the [Flutter SDK](https://docs.flutter.dev/get-started/install) installed on your machine.
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/Kaos-go_APP.git
+   git clone https://github.com/legalazedway/Kaos-go_APP.git
    cd Kaos-go_APP
    ```
 
@@ -59,8 +93,8 @@ This project was developed as part of the **Proyek Telematika** curriculum in 20
 
 ## 👤 Developer
 **Pralambang Manggala S**
-- [LinkedIn Profile](https://www.linkedin.com/in/your-profile)
-- [GitHub Profile](https://github.com/your-username)
+- [LinkedIn Profile](https://www.linkedin.com/in/legalazed/)
+- [GitHub Profile](https://github.com/legalazedway)
 
 ---
 *Created with passion for innovation in 2021.*
